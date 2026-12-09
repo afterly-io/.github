@@ -1,10 +1,3 @@
-<!--
-  afterly · GitHub-Organisationsprofil
-  Ablage: Repository «.github» der Organisation, Datei profile/README.md
-  Bilder liegen in profile/assets/ (SVG, Text in Pfade umgewandelt, keine Webfonts nötig).
-  Hell/Dunkel wechselt automatisch über <picture> und prefers-color-scheme.
--->
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <img alt="afterly: Dein digitaler Nachlass. einfach. sicher. menschlich." src="./assets/banner-light.svg" width="100%">
